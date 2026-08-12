@@ -1,5 +1,9 @@
 # WindowsStartupAudit
 
+[![test](https://github.com/Rulle560/WindowsStartupAudit/actions/workflows/test.yml/badge.svg)](https://github.com/Rulle560/WindowsStartupAudit/actions/workflows/test.yml)
+[![release](https://img.shields.io/github/v/release/Rulle560/WindowsStartupAudit)](https://github.com/Rulle560/WindowsStartupAudit/releases)
+[![license](https://img.shields.io/github/license/Rulle560/WindowsStartupAudit)](LICENSE)
+
 A read-only PowerShell tool that inventories common Windows persistence and auto-start locations, applies explainable risk heuristics, and exports portable JSON, CSV, and Markdown reports.
 
 > Early project notice: this repository is new. Findings are review leads, not proof of malicious behavior. Please validate them before changing a system.
@@ -70,6 +74,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\WindowsStartupAudit.
 - [ ] PowerShell Gallery packaging
 
 Ideas, false-positive reports, and safe test fixtures are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+The project uses a documented, evidence-based maintenance process. See
+[MAINTENANCE.md](MAINTENANCE.md) for response targets, release rules, and the
+public signals used to describe project adoption without inflating metrics.
 
 ## Security and privacy
 

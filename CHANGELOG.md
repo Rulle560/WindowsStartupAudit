@@ -4,6 +4,11 @@ All notable changes to this project will be documented here.
 
 ## [Unreleased]
 
+### Added
+
+- Public maintenance, adoption-evidence, and pull request review policies.
+- README badges for CI, releases, and licensing.
+
 ## [0.1.0] - 2026-08-12
 
 ### Added

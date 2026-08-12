@@ -10,14 +10,18 @@ permissions:
   contents: read
 
 jobs:
-  test:
-    strategy:
-      fail-fast: false
-      matrix:
-        shell: [powershell, pwsh]
+  windows-powershell:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Run dependency-free tests
-        shell: ${{ matrix.shell }}
+      - name: Run tests on Windows PowerShell 5.1
+        shell: powershell
+        run: ./tests/WindowsStartupAudit.Tests.ps1
+
+  powershell:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests on PowerShell 7
+        shell: pwsh
         run: ./tests/WindowsStartupAudit.Tests.ps1

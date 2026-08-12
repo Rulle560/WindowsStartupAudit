@@ -1,0 +1,5 @@
+wsa-report-*/
+*.tmp
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+name: Feature request
+description: Propose a collection source, report format, or explainable heuristic
+title: "[Feature]: "
+labels: [enhancement, triage]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: What review or troubleshooting task is currently difficult?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior
+      description: Explain expected output and false-positive considerations.
+    validations:
+      required: true
